@@ -9,7 +9,7 @@ The LLM pipeline does document extraction and underwriting scoring through Anthr
 **In public:**
 
 - [closeout-truth](https://github.com/jbelmana/closeout-truth) read Claude Code transcripts, pulled out claims like "merged #42" and checked each one against git and GitHub. Its first real run came in well short of 100%. Every suspect claim was a commit the agent never pushed.
-- [harness-health](https://github.com/jbelmana/harness-health) watched my agent setup with 11 check modules and 29 test files. A check that inspected zero items failed, because one early run couldn't read the repos it was auditing and still exited green.
+- [harness-health](https://github.com/jbelmana/harness-health) watched my agent setup with 11 check modules and 29 test files. A check that inspected zero items failed. Four times, a checker had reported green while inspecting nothing; one run couldn't even read the repos it was auditing.
 - [agentic-harness-patterns](https://github.com/jbelmana/agentic-harness-patterns) has the hook that blocks any file write over 200 lines before it lands, plus the relay that hands work to a fresh session when context fills up.
 
 I retired the first two in November 2026 when I rebuilt my agent setup. Both repos are archived, and the code is still there to read.
