@@ -11,10 +11,11 @@ The LLM pipeline does document extraction and underwriting scoring through Anthr
 - [closeout-truth](https://github.com/jbelmana/closeout-truth) read Claude Code transcripts, pulled out claims like "merged #42" and checked each one against git and GitHub. Its first real run came in well short of 100%. Every suspect claim was a commit the agent never pushed.
 - [harness-health](https://github.com/jbelmana/harness-health) watched my agent setup with 11 check modules and 29 test files. A check that inspected zero items failed. Four times, a checker had reported green while inspecting nothing; one run couldn't even read the repos it was auditing.
 - [agentic-harness-patterns](https://github.com/jbelmana/agentic-harness-patterns) has the hook that blocks any file write over 200 lines before it lands, plus the relay that hands work to a fresh session when context fills up.
+- [agent-evals](https://github.com/jbelmana/agent-evals) is the eval harness I use on my agent setup: 11 golden tasks, one bash runner, scored with grep. Every recorded run has passed, so it shows the method, not a caught regression.
 
 I retired the first two in November 2026 when I rebuilt my agent setup. Both repos are archived, and the code is still there to read.
 
-The eval baselines and the model routing are still in private repos. So is about 99% of my contribution graph.
+The model routing I use is still in a private repo. So is about 99% of my contribution graph.
 
 Before agents, I did the medical billing and the monthly books at a physical therapy clinic. I automated that close so a re-run can't double-post anything, and I still think about agent output that way.
 
