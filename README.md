@@ -17,8 +17,8 @@ I retired the first two in November 2026 when I rebuilt my agent setup. Both rep
 
 The model routing I use is still in a private repo. So is about 99% of my contribution graph.
 
-Before agents, I did the medical billing and the monthly books at a physical therapy clinic. I automated that close so a re-run can't double-post anything, and I still think about agent output that way.
+Since 2014 I've also done the medical billing and the monthly books at a physical therapy clinic. I automated that close so a re-run can't double-post anything, and I check agent work the same way.
 
 TypeScript · Node.js · Claude API · MCP integrations · Postgres/Prisma · BullMQ · GitHub Actions
 
-[LinkedIn](https://www.linkedin.com/in/jasonbelmana)
+[Case studies](https://jbelmana.github.io) · [LinkedIn](https://www.linkedin.com/in/jasonbelmana)
