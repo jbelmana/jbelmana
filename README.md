@@ -14,7 +14,7 @@ The LLM pipeline does document extraction and underwriting scoring through Anthr
 
 I retired the first two in November 2026 when I rebuilt my agent setup. Both repos are archived, and the code is still there to read.
 
-The eval baselines and model routing I run every day are still in private repos. So is about 99% of my contribution graph.
+The eval baselines and the model routing are still in private repos. So is about 99% of my contribution graph.
 
 Before agents, I did the medical billing and the monthly books at a physical therapy clinic. I automated that close so a re-run can't double-post anything, and I still think about agent output that way.
 
