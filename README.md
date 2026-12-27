@@ -2,7 +2,7 @@
 
 I build LLM pipelines and the tooling that checks what coding agents tell me. I'm looking for a remote AI Engineer role in the US.
 
-**LendMatrix.** I co-founded it and I'm its architect. It's software that merchant cash advance lenders use to run their deals, and it has paying customers. By git blame, about 70% of the code running today is mine (Dec 2026), and for the first six months it was mostly me. A second engineer joined in April 2026 and has merged most of the PRs since, so we co-own it now.
+**LendMatrix.** I co-founded it and I'm its architect. It's software that merchant cash advance lenders use to run their deals, and it has paying customers. By git blame, about 70% of the code running today is mine (Dec 2026), and for the first six months it was mostly me. A second engineer joined in April 2026 and has written most of the commits since, so we co-own it now.
 
 The LLM pipeline does document extraction and underwriting scoring through Anthropic tool-use schemas, with per-tenant rate limits and a test suite for AI spend. The code is private; I'm happy to walk through it.
 
