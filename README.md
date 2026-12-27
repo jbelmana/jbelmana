@@ -21,4 +21,4 @@ Since 2014 I've also done the medical billing and the monthly books at a physica
 
 TypeScript · Node.js · Claude API · MCP integrations · Postgres/Prisma · BullMQ · GitHub Actions
 
-[Case studies](https://jbelmana.github.io) · [LinkedIn](https://www.linkedin.com/in/jasonbelmana)
+[Case studies](https://jbelmana.github.io) · [LinkedIn](https://www.linkedin.com/in/jbelmana)
