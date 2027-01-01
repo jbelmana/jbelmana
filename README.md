@@ -7,6 +7,7 @@ I co-founded LendMatrix, lending software with paying customers, and built most 
 - [grounded-debate](https://github.com/jbelmana/grounded-debate): AI agents argue a decision. Code checks every number they use, and a wrong one costs the agent its vote.
 - [voice-drafts](https://github.com/jbelmana/voice-drafts) drafts replies in one person's writing voice and holds the doubtful ones for a person.
 - [footprint-tracker](https://github.com/jbelmana/footprint-tracker): I built this to get my family's details off people-search sites. It runs on your own computer.
+- [phone-operator](https://github.com/jbelmana/phone-operator): an AI agent works my iPhone from a Mac. It checks the screen again before every tap.
 - [agent-evals](https://github.com/jbelmana/agent-evals) is 11 small tests for a coding agent. The runner is adapted from a collaborator's.
 
 **Your move**
