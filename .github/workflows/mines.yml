@@ -1,0 +1,38 @@
+name: Minesweeper
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+# One move at a time. If moves pile up, the next run plays all of them, oldest first.
+concurrency:
+  # Other issues get their own group, so they can't push a waiting move out of the queue.
+  group: mines-${{ startsWith(github.event.issue.title, 'mines:') }}
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'mines:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Play
+        run: node game/run.js play "$RUNNER_TEMP/replies.json"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MINES_SEED: ${{ secrets.MINES_SEED }}
+      - name: Save the board
+        run: |
+          git add README.md game/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Minesweeper: update the board"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Reply
+        run: node game/run.js reply "$RUNNER_TEMP/replies.json"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
